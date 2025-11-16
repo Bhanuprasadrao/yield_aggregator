@@ -46,9 +46,9 @@ export default function HomePage() {
         <nav>
           <a href="/" style={navItem}>Home</a>
           <a href="/pools" style={navItem}>Pools</a>
-          <a href="#" style={navItem}>Portfolio</a>
-          <a href="#" style={navItem}>LP Starter Guide</a>
-          <a href="#" style={navItem}>Docs</a>
+          <a href="/portfolio" style={navItem}>Portfolio</a>
+          <a href="/guide" style={navItem}>LP Starter Guide</a>
+          <a href="/docs" style={navItem}>Docs</a>
         </nav>
 
         <button
@@ -104,8 +104,8 @@ export default function HomePage() {
             </div>
 
             <div style={{ marginLeft: "auto", display: "flex", alignItems: "center" }}>
-              <a href="#" style={createPoolBtn}>Create Pool +</a>
-              <a href="#" style={viewAllBtn}>View All</a>
+              <a href="/docs" style={createPoolBtn}>Create Pool +</a>
+              <a href="/docs" style={viewAllBtn}>View All</a>
             </div>
           </div>
 

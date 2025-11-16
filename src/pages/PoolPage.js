@@ -49,9 +49,9 @@ export default function App() {
         <nav>
           <a href="/" style={{ margin: "0 14px", color: "#fff", textDecoration: "none", fontWeight: "bold" }}>Home</a>
           <a href="/pools" style={{ margin: "0 14px", color: "#fff", textDecoration: "none", fontWeight: "bold" }}>Pools</a>
-          <a href="#" style={{ margin: "0 14px", color: "#fff", textDecoration: "none" }}>Portfolio</a>
-          <a href="#" style={{ margin: "0 14px", color: "#fff", textDecoration: "none" }}>LP Starter Guide</a>
-          <a href="#" style={{ margin: "0 14px", color: "#fff", textDecoration: "none" }}>Docs</a>
+          <a href="/portfolio" style={{ margin: "0 14px", color: "#fff", textDecoration: "none" }}>Portfolio</a>
+          <a href="/guide" style={{ margin: "0 14px", color: "#fff", textDecoration: "none" }}>LP Starter Guide</a>
+          <a href="/docs" style={{ margin: "0 14px", color: "#fff", textDecoration: "none" }}>Docs</a>
         </nav>
         <button
           onClick={() => setOpenModal(true)}
@@ -70,7 +70,7 @@ export default function App() {
       <h1 style={{ fontSize: "3rem", margin: "32px 0 8px 0" }}>DLMM</h1>
       <div>
         DLMM enables LPs to earn more through dynamic fees, precise liquidity concentration, and flexible liquidity strategies.
-        <a href="#" style={{ color: "#ffe27a", fontWeight: "bold", marginLeft: 8 }}>Learn about DLMM</a>
+        <a href="/docs" style={{ color: "#ffe27a", fontWeight: "bold", marginLeft: 8 }}>Learn about DLMM</a>
       </div>
       {/* Tabs */}
       <div style={{ display: "flex", margin: "32px 0 12px 0" }}>
