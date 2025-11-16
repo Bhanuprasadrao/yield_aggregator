@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import WalletModal from "../components/WalletModal"; // Make sure this file exists (from previous step)
 
 const dlmmPools = [
@@ -44,11 +45,11 @@ export default function HomePage() {
         <img src="/logo.svg" alt="Meteora" style={{ width: 32, marginRight: 16 }} />
 
         <nav>
-          <a href="/" style={navItem}>Home</a>
-          <a href="/pools" style={navItem}>Pools</a>
-          <a href="/portfolio" style={navItem}>Portfolio</a>
-          <a href="/guide" style={navItem}>LP Starter Guide</a>
-          <a href="/docs" style={navItem}>Docs</a>
+          <Link to="/" style={navItem}>Home</Link>
+          <Link to="/pools" style={navItem}>Pools</Link>
+          <Link to="/portfolio" style={navItem}>Portfolio</Link>
+          <Link to="/guide" style={navItem}>LP Starter Guide</Link>
+          <Link to="/docs" style={navItem}>Docs</Link>
         </nav>
 
         <button
@@ -104,8 +105,8 @@ export default function HomePage() {
             </div>
 
             <div style={{ marginLeft: "auto", display: "flex", alignItems: "center" }}>
-              <a href="/docs" style={createPoolBtn}>Create Pool +</a>
-              <a href="/docs" style={viewAllBtn}>View All</a>
+              <Link to="/docs" style={createPoolBtn}>Create Pool +</Link>
+              <Link to="/docs" style={viewAllBtn}>View All</Link>
             </div>
           </div>
 
